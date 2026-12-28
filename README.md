@@ -2,6 +2,8 @@
 
 A small ESP32 + CC1101 unit that listens to a **Marlec Solar iBoost+** hot water controller on 868MHz and publishes what it sees to **MQTT**. Use it to feed Home Assistant, Node-RED, EmonCMS or anything else that reads MQTT.
 
+![iBoost2MQTT](docs/iBoost2MQTT.jpg)
+
 It is **monitor only**. It never pretends to be the iBoost's clamp sender and never changes the iBoost's settings. It does ask the main unit for its figures, the same way an iBoost Buddy display does (see the note on Buddy polling below).
 
 Based on [m0wmt/iBoostMonitor](https://github.com/m0wmt/iBoostMonitor). This version drops the TFT display and LEDs and adds a small OLED, over-the-air updates and a status-only MQTT interface.
